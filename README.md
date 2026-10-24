@@ -12,6 +12,7 @@ If you use them, please cite this repository!
 | `de_DE`  | [kerstin](https://github.com/OHF-Voice/voice-datasets/releases/download/v1.0.0/de_DE-kerstin.zip) | [Listen](https://github.com/NabuCasa/voice-datasets/raw/master/de_DE/kerstin/de_rhasspy-0004.mp3) | 2023-05-23 |
 | `en_US`  | [joe](https://github.com/OHF-Voice/voice-datasets/releases/download/v1.0.0/en_US-joe.zip) | [Listen](https://github.com/NabuCasa/voice-datasets/raw/master/en_US/joe/0000000001.mp3) | 2023-05-23 |
 | `en_US`  | [kathleen](https://github.com/OHF-Voice/voice-datasets/releases/download/v1.0.0/en_US-kathleen.zip) | [Listen](https://github.com/NabuCasa/voice-datasets/raw/master/en_US/kathleen/arctic_a0001_1592748574.mp3) | 2023-05-23 |
+| `en_US`  | [mike](https://github.com/OHF-Voice/voice-datasets/releases/download/v1.0.0/en_US-mike.zip) | [Listen](https://github.com/NabuCasa/voice-datasets/raw/master/en_US/mike/0000000198.mp3) | 2026-10-24 |
 | `es_ES`  | [dave](https://github.com/OHF-Voice/voice-datasets/releases/download/v1.0.0/es_ES-dave.zip) | [Listen](https://github.com/NabuCasa/voice-datasets/raw/master/es_ES/dave/0000000001.mp3) | 2023-05-25 |
 | `hu_HU`  | [anna](https://github.com/OHF-Voice/voice-datasets/releases/download/v1.0.0/hu_HU-anna.zip) | [Listen](https://github.com/NabuCasa/voice-datasets/raw/master/hu_HU/anna/0000000001.mp3) | 2023-08-25 |
 | `hu_HU`  | [berta](https://github.com/OHF-Voice/voice-datasets/releases/download/v1.0.0/hu_HU-berta.zip) | [Listen](https://github.com/NabuCasa/voice-datasets/raw/master/hu_HU/berta/0000000001.mp3) | 2023-08-02 |
